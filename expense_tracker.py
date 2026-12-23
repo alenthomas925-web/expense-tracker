@@ -15,7 +15,7 @@ while True:
     if choice == "1":
         name = input("Enter expense name: ")
         amount = float(input("Enter expense amount: "))
-        if amount != int(amount) or amount != float(amount):
+        if amount <= 0:
             print("Please enter a valid amount (e.g., 10.00).")
             continue
         #Adds the expense to the list if it doesn't already exist
